@@ -1,0 +1,8 @@
+{
+  "name": "halftone-dots-illustration",
+  "version": "1.0.0",
+  "description": "Turn an image into a one-colour halftone illustration made of round dots, as PNG and SVG or inside Figma.",
+  "author": {
+    "name": "andreygorskikh2000-cyber"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "pixel-dither-illustration",
+  "version": "1.0.0",
+  "description": "Turn an image into a one-colour pixel illustration made of square cells, as PNG and SVG or inside Figma.",
+  "author": {
+    "name": "andreygorskikh2000-cyber"
+  }
+}

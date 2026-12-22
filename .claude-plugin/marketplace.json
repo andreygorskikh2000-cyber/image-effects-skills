@@ -1,0 +1,19 @@
+{
+  "name": "image-effects-skills",
+  "description": "Two skills that turn images into one-colour dotted or pixelized illustrations.",
+  "owner": {
+    "name": "andreygorskikh2000-cyber"
+  },
+  "plugins": [
+    {
+      "name": "halftone-dots-illustration",
+      "source": "./plugins/halftone-dots-illustration",
+      "description": "Dotted effect: turn an image into a one-colour halftone made of round dots."
+    },
+    {
+      "name": "pixel-dither-illustration",
+      "source": "./plugins/pixel-dither-illustration",
+      "description": "Pixel effect: turn an image into a one-colour illustration made of square cells."
+    }
+  ]
+}
